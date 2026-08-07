@@ -48,8 +48,6 @@ pip install -r requirements.txt
 jupyter notebook hospital_length_of_stay_prediction.ipynb
 ```
 
-**View with outputs (no setup):**
-[Open in nbviewer](https://nbviewer.org/github/Jainishcodee/hospital-length-of-stay-prediction/blob/main/hospital_length_of_stay_prediction.ipynb)
 
 ---
 *Built as a hands-on machine-learning practical. Dataset not included.*
